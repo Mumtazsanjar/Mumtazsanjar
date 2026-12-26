@@ -1,16 +1,27 @@
-## Hi there 👋
+# Hi, I'm Mumtaz Sanjar 👋
 
-<!--
-**Mumtazsanjar/Mumtazsanjar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-Stack Web Developer from Pakistan** — PHP, Laravel, WordPress/Elementor & SEO.
+Available for **remote full-time roles** and **freelance projects**.
 
-Here are some ideas to get you started:
+🌐 Portfolio: [mumtazsanjar-portfolio.vercel.app](https://mumtazsanjar-portfolio.vercel.app/)
+💼 LinkedIn: [Mumtaz Sanjar](https://www.linkedin.com/in/mumtaz-sanjar-220925386/)
+📧 Email: mumtazsanjar@gmail.com
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Live Work
+
+- **[Typuno](https://typuno.online)** — my own typing speed test platform: WPM & accuracy tracking, multiple time modes, 90+ passages and a 3D bike typing race.
+- **[Jewels by Alghousia](https://jewelsbyalghousia.com)** — jewellery e-commerce website; I also developed its iOS and Android apps.
+- **[FutureEV](https://futureev.bike)** — US e-bike e-commerce store I contributed to.
+
+## 🛠️ What I Do
+
+- **Backend:** PHP, Laravel, MySQL
+- **Frontend:** HTML5, CSS3, JavaScript, Bootstrap
+- **CMS & SEO:** WordPress, Elementor, WooCommerce, on-page SEO, Google Search Console
+- **Tools:** Git & GitHub, Cloudflare
+
+I build fast, responsive business and e-commerce websites — and I care about clean code, honest timelines and clear communication.
+
+## 📫 Let's Talk
+
+Have a project in mind or a remote role to fill? Reach me at **mumtazsanjar@gmail.com** or on [LinkedIn](https://www.linkedin.com/in/mumtaz-sanjar-220925386/).
